@@ -1,0 +1,15 @@
+_This project is still in the planning stages.._
+
+Premise: A mousetrap that will alert the owner upon triggering (to avoid smelly messes).
+
+Parts: Arduino D1 Mini wired in series with a microswitch and battery pack. 
+When the trap activates, the switch connects power and the Arduino connects to the configured wifi, then enters deep sleep after 5 minutes.
+
+![20220828_142612](https://user-images.githubusercontent.com/6173152/189529624-b1105c60-f0fd-4705-b421-20dd45d29d55.jpg)
+![20220828_130930](https://user-images.githubusercontent.com/6173152/189529630-1fdee207-0232-4409-ab1a-77b0bc77915e.jpg)
+
+This worked well as a prototype only because my router has options to flag clients on connection. 
+
+Rev2 goals: Use WifiManager and email packages to allow dynamic ssid config and email owner upon trigger.
+Basic states:
+  Power on -> Config page  < optional test cycle > -> wifi client and email send -> deep sleep
