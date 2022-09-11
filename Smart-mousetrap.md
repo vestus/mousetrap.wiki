@@ -2,7 +2,7 @@ _This project is still in the planning stages.._
 
 Premise: A mousetrap that will alert the owner upon triggering (to avoid smelly messes).
 
-Parts: Arduino D1 Mini wired in series with a microswitch and battery pack. 
+Parts: Arduino D1 Mini wired in series with a microswitch and battery pack. Standard mousetrap is held by screws but removable for disposal.
 When the trap activates, the switch connects power and the Arduino connects to the configured wifi, then enters deep sleep after 5 minutes.
 
 ![20220828_142612](https://user-images.githubusercontent.com/6173152/189529624-b1105c60-f0fd-4705-b421-20dd45d29d55.jpg)
