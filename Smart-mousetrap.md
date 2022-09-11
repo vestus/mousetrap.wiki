@@ -6,7 +6,7 @@ Parts: Arduino D1 Mini wired in series with a microswitch and battery pack.
 When the trap activates, the switch connects power and the Arduino connects to the configured wifi, then enters deep sleep after 5 minutes.
 
 ![20220828_142612](https://user-images.githubusercontent.com/6173152/189529624-b1105c60-f0fd-4705-b421-20dd45d29d55.jpg)
-![20220828_130930](https://user-images.githubusercontent.com/6173152/189529630-1fdee207-0232-4409-ab1a-77b0bc77915e.jpg)
+![20220828_130937](https://user-images.githubusercontent.com/6173152/189530040-e931b861-3105-4290-8fa3-cce5fb777e1e.jpg)
 
 This worked well as a prototype only because my router has options to flag clients on connection. 
 
